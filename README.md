@@ -1,2 +1,2 @@
 # rong-game
-Rong, a VR game for Quest and PC
+Rong, a VR game for Quest
